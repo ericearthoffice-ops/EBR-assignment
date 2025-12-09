@@ -1,0 +1,369 @@
+|2025-12-03|11:25:56.994| [WARNING] C:\Users\k\AppData\Local\Programs\Python\Python310\lib\site-packages\albumentations\__init__.py:24: UserWarning: A new version of Albumentations is available: 2.0.8 (you have 1.4.21). Upgrade using: pip install -U albumentations. To disable automatic update checks, set the environment variable NO_ALBUMENTATIONS_UPDATE to 1.
+  check_for_updates()
+
+
+================================================================================
+MACENKO NORMALIZATION TRAINING
+================================================================================
+
+Experiment: macenko
+Description: Macenko stain normalization
+Save directory: D:\Visual Studio 2022\EBR assignment\color-norm-research\experiments\macenko
+Target image: D:\Visual Studio 2022\EBR assignment\color-norm-research\experiments\macenko\target_image.tif
+
+Device: cuda
+GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+GPU Memory: 4.00 GB
+
+--------------------------------------------------------------------------------
+Creating Macenko normalizer...
+Normalizer: NormalizerWrapper(method='macenko', status='fitted')
+
+--------------------------------------------------------------------------------
+Loading dataset...
+Total images: 100,000
+Class distribution:
+  ADI: 10,407
+  BACK: 10,566
+  DEB: 11,512
+  LYM: 11,557
+  MUC: 8,896
+  MUS: 13,536
+  NORM: 8,763
+  STR: 10,446
+  TUM: 14,317
+
+--------------------------------------------------------------------------------
+Creating train/validation split...
+Training samples: 80,000
+Validation samples: 20,000
+
+(process:17976): GLib-GIO-WARNING **: 11:25:58.687: Failed to open application manifest `C:\Program Files\WindowsApps\Microsoft.MinecraftJavaEdition_1.0.5.0_x64__8wekyb3d8bbwe\AppxManifest.xml' for package #58 (`Microsoft.MinecraftJavaEdition_1.0.5.0_x64__8wekyb3d8bbwe'): error code 0x2
+
+(process:17976): GLib-GIO-WARNING **: 11:25:58.805: Failed to open application manifest `C:\Program Files\WindowsApps\Microsoft.4297127D64EC6_2.2.2.0_x64__8wekyb3d8bbwe\AppxManifest.xml' for package #75 (`Microsoft.4297127D64EC6_2.2.2.0_x64__8wekyb3d8bbwe'): error code 0x2
+
+--------------------------------------------------------------------------------
+Creating data loaders...
+Batch size: 32
+Training batches: 2500
+Validation batches: 625
+
+--------------------------------------------------------------------------------
+Creating model...
+Model: ResNet18
+Total parameters: 11,181,129
+Trainable parameters: 11,181,129
+
+--------------------------------------------------------------------------------
+Initializing trainer...
+|2025-12-03|11:25:59.945| [WARNING] C:\Users\k\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\optim\lr_scheduler.py:62: UserWarning: The verbose parameter is deprecated. Please use get_last_lr() to access the learning rate.
+  warnings.warn(
+
+|2025-12-03|11:25:59.946| [WARNING] D:\Visual Studio 2022\EBR assignment\color-norm-research\src\training\trainer.py:89: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  self.scaler = GradScaler() if self.use_mixed_precision else None
+
+Trainer initialized:
+  Device: cuda
+  Mixed precision: True
+  Learning rate: 0.0001
+  Batch size: 32
+  Epochs: 50
+  Early stopping patience: 10
+  Save directory: D:\Visual Studio 2022\EBR assignment\color-norm-research\experiments\macenko
+
+================================================================================
+
+================================================================================
+STARTING TRAINING
+================================================================================
+
+Epoch 1/50
+--------------------------------------------------------------------------------
+|2025-12-03|11:26:00.736| [WARNING] D:\Visual Studio 2022\EBR assignment\color-norm-research\src\training\trainer.py:135: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with autocast():
+
+  Batch [100/2500] Loss: 0.2392, Acc: 90.62%
+  Batch [200/2500] Loss: 0.1359, Acc: 96.88%
+  Batch [300/2500] Loss: 0.2089, Acc: 90.62%
+  Batch [400/2500] Loss: 0.2138, Acc: 93.75%
+  Batch [500/2500] Loss: 0.2949, Acc: 93.75%
+  Batch [600/2500] Loss: 0.2387, Acc: 90.62%
+  Batch [700/2500] Loss: 0.1336, Acc: 96.88%
+|2025-12-03|11:47:25.964| [WARNING] C:\Users\k\AppData\Local\Programs\Python\Python310\lib\site-packages\tiatoolbox\tools\stainnorm.py:105: RuntimeWarning: overflow encountered in exp
+  trans = 255 * np.exp(
+
+  Batch [800/2500] Loss: 0.1310, Acc: 96.88%
+  Batch [900/2500] Loss: 0.1775, Acc: 90.62%
+  Batch [1000/2500] Loss: 0.1242, Acc: 93.75%
+  Batch [1100/2500] Loss: 0.0198, Acc: 100.00%
+  Batch [1200/2500] Loss: 0.2852, Acc: 93.75%
+  Batch [1300/2500] Loss: 0.1551, Acc: 93.75%
+  Batch [1400/2500] Loss: 0.0575, Acc: 96.88%
+  Batch [1500/2500] Loss: 0.2690, Acc: 90.62%
+  Batch [1600/2500] Loss: 0.1006, Acc: 93.75%
+  Batch [1700/2500] Loss: 0.0472, Acc: 100.00%
+  Batch [1800/2500] Loss: 0.1098, Acc: 93.75%
+  Batch [1900/2500] Loss: 0.0407, Acc: 100.00%
+  Batch [2000/2500] Loss: 0.0041, Acc: 100.00%
+  Batch [2100/2500] Loss: 0.2317, Acc: 93.75%
+  Batch [2200/2500] Loss: 0.6039, Acc: 90.62%
+  Batch [2300/2500] Loss: 0.0902, Acc: 96.88%
+  Batch [2400/2500] Loss: 0.0164, Acc: 100.00%
+  Batch [2500/2500] Loss: 0.0303, Acc: 100.00%
+|2025-12-03|12:16:57.412| [WARNING] D:\Visual Studio 2022\EBR assignment\color-norm-research\src\training\trainer.py:181: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with autocast():
+
+
+Epoch 1 Summary:
+  Train Loss: 0.1623, Train Acc: 94.74%
+  Val Acc: 97.19%, Val F1: 0.9719
+  Val Kappa: 0.9683
+  Learning Rate: 1.00e-04
+  [CHECKPOINT] Saved best model to D:\Visual Studio 2022\EBR assignment\color-norm-research\experiments\macenko\checkpoints\best.pth
+  [BEST] New best model! macro_f1: 0.9719 (+0.9719)
+  Epoch time: 58.15 minutes
+
+Epoch 2/50
+--------------------------------------------------------------------------------
+|2025-12-03|12:24:09.338| [WARNING] D:\Visual Studio 2022\EBR assignment\color-norm-research\src\training\trainer.py:135: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with autocast():
+
+  Batch [100/2500] Loss: 0.2348, Acc: 90.62%
+  Batch [200/2500] Loss: 0.0191, Acc: 100.00%
+  Batch [300/2500] Loss: 0.1004, Acc: 93.75%
+  Batch [400/2500] Loss: 0.0508, Acc: 96.88%
+  Batch [500/2500] Loss: 0.0830, Acc: 96.88%
+  Batch [600/2500] Loss: 0.0088, Acc: 100.00%
+  Batch [700/2500] Loss: 0.0997, Acc: 93.75%
+|2025-12-03|12:33:06.234| [WARNING] C:\Users\k\AppData\Local\Programs\Python\Python310\lib\site-packages\tiatoolbox\tools\stainnorm.py:105: RuntimeWarning: overflow encountered in exp
+  trans = 255 * np.exp(
+
+  Batch [800/2500] Loss: 0.0950, Acc: 96.88%
+  Batch [900/2500] Loss: 0.0808, Acc: 96.88%
+  Batch [1000/2500] Loss: 0.0258, Acc: 100.00%
+  Batch [1100/2500] Loss: 0.0331, Acc: 100.00%
+  Batch [1200/2500] Loss: 0.1144, Acc: 93.75%
+  Batch [1300/2500] Loss: 0.0771, Acc: 96.88%
+  Batch [1400/2500] Loss: 0.0169, Acc: 100.00%
+  Batch [1500/2500] Loss: 0.0577, Acc: 93.75%
+  Batch [1600/2500] Loss: 0.0506, Acc: 100.00%
+  Batch [1700/2500] Loss: 0.1894, Acc: 93.75%
+  Batch [1800/2500] Loss: 0.0998, Acc: 96.88%
+  Batch [1900/2500] Loss: 0.0271, Acc: 100.00%
+  Batch [2000/2500] Loss: 0.0140, Acc: 100.00%
+  Batch [2100/2500] Loss: 0.2938, Acc: 96.88%
+  Batch [2200/2500] Loss: 0.0151, Acc: 100.00%
+  Batch [2300/2500] Loss: 0.0627, Acc: 96.88%
+  Batch [2400/2500] Loss: 0.1251, Acc: 96.88%
+  Batch [2500/2500] Loss: 0.0197, Acc: 100.00%
+|2025-12-03|12:54:48.221| [WARNING] D:\Visual Studio 2022\EBR assignment\color-norm-research\src\training\trainer.py:181: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with autocast():
+
+
+Epoch 2 Summary:
+  Train Loss: 0.0951, Train Acc: 96.94%
+  Val Acc: 97.78%, Val F1: 0.9778
+  Val Kappa: 0.9750
+  Learning Rate: 1.00e-04
+  [CHECKPOINT] Saved best model to D:\Visual Studio 2022\EBR assignment\color-norm-research\experiments\macenko\checkpoints\best.pth
+  [BEST] New best model! macro_f1: 0.9778 (+0.0059)
+  Epoch time: 37.80 minutes
+
+Epoch 3/50
+--------------------------------------------------------------------------------
+|2025-12-03|13:01:57.277| [WARNING] D:\Visual Studio 2022\EBR assignment\color-norm-research\src\training\trainer.py:135: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with autocast():
+
+  Batch [100/2500] Loss: 0.4591, Acc: 93.75%
+  Batch [200/2500] Loss: 0.0752, Acc: 96.88%
+  Batch [300/2500] Loss: 0.2399, Acc: 96.88%
+  Batch [400/2500] Loss: 0.1090, Acc: 96.88%
+  Batch [500/2500] Loss: 0.1767, Acc: 93.75%
+  Batch [600/2500] Loss: 0.0663, Acc: 96.88%
+  Batch [700/2500] Loss: 0.0665, Acc: 96.88%
+  Batch [800/2500] Loss: 0.1386, Acc: 93.75%
+|2025-12-03|13:14:55.898| [WARNING] C:\Users\k\AppData\Local\Programs\Python\Python310\lib\site-packages\tiatoolbox\tools\stainnorm.py:105: RuntimeWarning: overflow encountered in exp
+  trans = 255 * np.exp(
+
+  Batch [900/2500] Loss: 0.2069, Acc: 93.75%
+  Batch [1000/2500] Loss: 0.0280, Acc: 100.00%
+  Batch [1100/2500] Loss: 0.0854, Acc: 96.88%
+  Batch [1200/2500] Loss: 0.1195, Acc: 96.88%
+  Batch [1300/2500] Loss: 0.0452, Acc: 96.88%
+  Batch [1400/2500] Loss: 0.1017, Acc: 96.88%
+  Batch [1500/2500] Loss: 0.0564, Acc: 96.88%
+  Batch [1600/2500] Loss: 0.0248, Acc: 100.00%
+  Batch [1700/2500] Loss: 0.0475, Acc: 96.88%
+  Batch [1800/2500] Loss: 0.1336, Acc: 93.75%
+  Batch [1900/2500] Loss: 0.0512, Acc: 96.88%
+  Batch [2000/2500] Loss: 0.0370, Acc: 100.00%
+  Batch [2100/2500] Loss: 0.0145, Acc: 100.00%
+  Batch [2200/2500] Loss: 0.0538, Acc: 96.88%
+  Batch [2300/2500] Loss: 0.0880, Acc: 96.88%
+  Batch [2400/2500] Loss: 0.0788, Acc: 96.88%
+  Batch [2500/2500] Loss: 0.0506, Acc: 96.88%
+|2025-12-03|13:36:42.362| [WARNING] D:\Visual Studio 2022\EBR assignment\color-norm-research\src\training\trainer.py:181: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with autocast():
+
+
+Epoch 3 Summary:
+  Train Loss: 0.0774, Train Acc: 97.49%
+  Val Acc: 97.91%, Val F1: 0.9790
+  Val Kappa: 0.9764
+  Learning Rate: 1.00e-04
+  [CHECKPOINT] Saved best model to D:\Visual Studio 2022\EBR assignment\color-norm-research\experiments\macenko\checkpoints\best.pth
+  [BEST] New best model! macro_f1: 0.9790 (+0.0013)
+  Epoch time: 41.75 minutes
+
+Epoch 4/50
+--------------------------------------------------------------------------------
+|2025-12-03|13:43:41.931| [WARNING] D:\Visual Studio 2022\EBR assignment\color-norm-research\src\training\trainer.py:135: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with autocast():
+
+  Batch [100/2500] Loss: 0.0576, Acc: 100.00%
+  Batch [200/2500] Loss: 0.1308, Acc: 93.75%
+  Batch [300/2500] Loss: 0.0851, Acc: 96.88%
+  Batch [400/2500] Loss: 0.0935, Acc: 96.88%
+  Batch [500/2500] Loss: 0.0055, Acc: 100.00%
+  Batch [600/2500] Loss: 0.1651, Acc: 96.88%
+  Batch [700/2500] Loss: 0.0447, Acc: 100.00%
+  Batch [800/2500] Loss: 0.0892, Acc: 93.75%
+  Batch [900/2500] Loss: 0.0714, Acc: 96.88%
+  Batch [1000/2500] Loss: 0.0325, Acc: 96.88%
+  Batch [1100/2500] Loss: 0.0617, Acc: 96.88%
+  Batch [1200/2500] Loss: 0.0337, Acc: 100.00%
+  Batch [1300/2500] Loss: 0.1246, Acc: 96.88%
+  Batch [1400/2500] Loss: 0.0376, Acc: 96.88%
+  Batch [1500/2500] Loss: 0.0170, Acc: 100.00%
+  Batch [1600/2500] Loss: 0.0751, Acc: 96.88%
+  Batch [1700/2500] Loss: 0.1946, Acc: 90.62%
+  Batch [1800/2500] Loss: 0.0355, Acc: 96.88%
+|2025-12-03|14:05:49.024| [WARNING] C:\Users\k\AppData\Local\Programs\Python\Python310\lib\site-packages\tiatoolbox\tools\stainnorm.py:105: RuntimeWarning: overflow encountered in exp
+  trans = 255 * np.exp(
+
+  Batch [1900/2500] Loss: 0.0303, Acc: 100.00%
+  Batch [2000/2500] Loss: 0.0167, Acc: 100.00%
+  Batch [2100/2500] Loss: 0.0771, Acc: 96.88%
+  Batch [2200/2500] Loss: 0.0724, Acc: 96.88%
+  Batch [2300/2500] Loss: 0.0296, Acc: 100.00%
+  Batch [2400/2500] Loss: 0.0256, Acc: 100.00%
+  Batch [2500/2500] Loss: 0.2252, Acc: 96.88%
+|2025-12-03|14:13:41.200| [WARNING] D:\Visual Studio 2022\EBR assignment\color-norm-research\src\training\trainer.py:181: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with autocast():
+
+
+Epoch 4 Summary:
+  Train Loss: 0.0675, Train Acc: 97.83%
+  Val Acc: 98.50%, Val F1: 0.9852
+  Val Kappa: 0.9831
+  Learning Rate: 1.00e-04
+  [CHECKPOINT] Saved best model to D:\Visual Studio 2022\EBR assignment\color-norm-research\experiments\macenko\checkpoints\best.pth
+  [BEST] New best model! macro_f1: 0.9852 (+0.0061)
+  Epoch time: 36.87 minutes
+
+Epoch 5/50
+--------------------------------------------------------------------------------
+|2025-12-03|14:20:33.942| [WARNING] D:\Visual Studio 2022\EBR assignment\color-norm-research\src\training\trainer.py:135: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with autocast():
+
+  Batch [100/2500] Loss: 0.0371, Acc: 96.88%
+  Batch [200/2500] Loss: 0.0218, Acc: 100.00%
+|2025-12-03|14:23:56.448| [WARNING] C:\Users\k\AppData\Local\Programs\Python\Python310\lib\site-packages\tiatoolbox\tools\stainnorm.py:105: RuntimeWarning: overflow encountered in exp
+  trans = 255 * np.exp(
+
+  Batch [300/2500] Loss: 0.0333, Acc: 100.00%
+  Batch [400/2500] Loss: 0.0353, Acc: 96.88%
+  Batch [500/2500] Loss: 0.2201, Acc: 90.62%
+  Batch [600/2500] Loss: 0.0195, Acc: 100.00%
+  Batch [700/2500] Loss: 0.0024, Acc: 100.00%
+  Batch [800/2500] Loss: 0.0034, Acc: 100.00%
+  Batch [900/2500] Loss: 0.0034, Acc: 100.00%
+  Batch [1000/2500] Loss: 0.0160, Acc: 100.00%
+  Batch [1100/2500] Loss: 0.0169, Acc: 100.00%
+  Batch [1200/2500] Loss: 0.0034, Acc: 100.00%
+  Batch [1300/2500] Loss: 0.0144, Acc: 100.00%
+  Batch [1400/2500] Loss: 0.0137, Acc: 100.00%
+  Batch [1500/2500] Loss: 0.0687, Acc: 96.88%
+  Batch [1600/2500] Loss: 0.0956, Acc: 93.75%
+  Batch [1700/2500] Loss: 0.0629, Acc: 96.88%
+  Batch [1800/2500] Loss: 0.0744, Acc: 96.88%
+  Batch [1900/2500] Loss: 0.0590, Acc: 96.88%
+  Batch [2000/2500] Loss: 0.0214, Acc: 100.00%
+  Batch [2100/2500] Loss: 0.0046, Acc: 100.00%
+  Batch [2200/2500] Loss: 0.0485, Acc: 96.88%
+  Batch [2300/2500] Loss: 0.0349, Acc: 100.00%
+  Batch [2400/2500] Loss: 0.0054, Acc: 100.00%
+  Batch [2500/2500] Loss: 0.0065, Acc: 100.00%
+|2025-12-03|14:50:32.454| [WARNING] D:\Visual Studio 2022\EBR assignment\color-norm-research\src\training\trainer.py:181: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with autocast():
+
+
+Epoch 5 Summary:
+  Train Loss: 0.0595, Train Acc: 98.10%
+  Val Acc: 98.08%, Val F1: 0.9810
+  Val Kappa: 0.9783
+  Learning Rate: 1.00e-04
+  [INFO] No improvement. Patience: 1/10
+  Epoch time: 36.93 minutes
+
+Epoch 6/50
+--------------------------------------------------------------------------------
+|2025-12-03|14:57:29.765| [WARNING] D:\Visual Studio 2022\EBR assignment\color-norm-research\src\training\trainer.py:135: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with autocast():
+
+  Batch [100/2500] Loss: 0.0146, Acc: 100.00%
+  Batch [200/2500] Loss: 0.0533, Acc: 96.88%
+  Batch [300/2500] Loss: 0.0044, Acc: 100.00%
+  Batch [400/2500] Loss: 0.0067, Acc: 100.00%
+  Batch [500/2500] Loss: 0.0886, Acc: 96.88%
+  Batch [600/2500] Loss: 0.0573, Acc: 96.88%
+  Batch [700/2500] Loss: 0.0187, Acc: 100.00%
+  Batch [800/2500] Loss: 0.0168, Acc: 100.00%
+  Batch [900/2500] Loss: 0.0478, Acc: 100.00%
+|2025-12-03|16:09:09.434| [WARNING] C:\Users\k\AppData\Local\Programs\Python\Python310\lib\site-packages\tiatoolbox\tools\stainnorm.py:105: RuntimeWarning: overflow encountered in exp
+  trans = 255 * np.exp(
+
+  Batch [1000/2500] Loss: 0.0323, Acc: 96.88%
+  Batch [1100/2500] Loss: 0.0435, Acc: 96.88%
+  Batch [1200/2500] Loss: 0.0380, Acc: 96.88%
+  Batch [1300/2500] Loss: 0.0086, Acc: 100.00%
+  Batch [1400/2500] Loss: 0.0132, Acc: 100.00%
+  Batch [1500/2500] Loss: 0.0012, Acc: 100.00%
+  Batch [1600/2500] Loss: 0.0049, Acc: 100.00%
+  Batch [1700/2500] Loss: 0.4521, Acc: 90.62%
+  Batch [1800/2500] Loss: 0.0467, Acc: 96.88%
+  Batch [1900/2500] Loss: 0.0884, Acc: 93.75%
+  Batch [2000/2500] Loss: 0.1953, Acc: 93.75%
+  Batch [2100/2500] Loss: 0.0102, Acc: 100.00%
+  Batch [2200/2500] Loss: 0.2159, Acc: 96.88%
+  Batch [2300/2500] Loss: 0.0209, Acc: 100.00%
+  Batch [2400/2500] Loss: 0.2693, Acc: 96.88%
+  Batch [2500/2500] Loss: 0.0647, Acc: 96.88%
+|2025-12-03|16:29:05.868| [WARNING] D:\Visual Studio 2022\EBR assignment\color-norm-research\src\training\trainer.py:181: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with autocast():
+
+
+Epoch 6 Summary:
+  Train Loss: 0.0548, Train Acc: 98.27%
+  Val Acc: 98.48%, Val F1: 0.9845
+  Val Kappa: 0.9828
+  Learning Rate: 1.00e-04
+  [INFO] No improvement. Patience: 2/10
+  Epoch time: 98.95 minutes
+
+Epoch 7/50
+--------------------------------------------------------------------------------
+|2025-12-03|16:36:26.490| [WARNING] D:\Visual Studio 2022\EBR assignment\color-norm-research\src\training\trainer.py:135: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with autocast():
+
+|2025-12-03|16:36:28.087| [WARNING] C:\Users\k\AppData\Local\Programs\Python\Python310\lib\site-packages\tiatoolbox\tools\stainnorm.py:105: RuntimeWarning: overflow encountered in exp
+  trans = 255 * np.exp(
+
+  Batch [100/2500] Loss: 0.0112, Acc: 100.00%
+  Batch [200/2500] Loss: 0.0915, Acc: 96.88%
+  Batch [300/2500] Loss: 0.0518, Acc: 96.88%
+  Batch [400/2500] Loss: 0.0051, Acc: 100.00%
+  Batch [500/2500] Loss: 0.1941, Acc: 93.75%
+  Batch [600/2500] Loss: 0.0024, Acc: 100.00%
+  Batch [700/2500] Loss: 0.0006, Acc: 100.00%
+  Batch [800/2500] Loss: 0.0051, Acc: 100.00%

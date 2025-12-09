@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(\"d:\\Visual Studio 2022\\EBR assignment\\color-norm-research\\venv\\Scripts\\python.exe\":*)",
+      "Bash(venv/Scripts/pip.exe uninstall:*)",
+      "Bash(wmic logicaldisk:*)",
+      "Bash(python scripts/02_train_baseline.py:*)",
+      "Bash(cat:*)",
+      "Bash(python:*)",
+      "Bash(tee:*)",
+      "Bash(nvidia-smi:*)",
+      "Bash(netstat:*)",
+      "Bash(findstr:*)",
+      "Bash(taskkill:*)",
+      "Bash(tensorboard:*)",
+      "Bash(timeout 5 bash:*)",
+      "Bash(dir:*)",
+      "Bash(tasklist:*)",
+      "Bash(\"d:\\Visual Studio 2022\\EBR assignment\\color-norm-research\\venv\\Scripts\\python.exe\" scripts/06_statistical_analysis.py)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

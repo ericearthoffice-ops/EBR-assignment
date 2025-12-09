@@ -1,0 +1,5 @@
+Cochran's Q Test Results
+Methods: ['baseline', 'macenko', 'reinhard', 'vahadane']
+Q-statistic: 7778.6871
+p-value: 0.0000e+00
+Significant: True

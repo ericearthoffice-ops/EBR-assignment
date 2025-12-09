@@ -1,0 +1,2 @@
+Total_Samples,All_Methods_Correct,All_Methods_Wrong,Mean_Correctness,Median_Correctness,baseline_Accuracy,baseline_Errors,macenko_Accuracy,macenko_Errors,reinhard_Accuracy,reinhard_Errors,vahadane_Accuracy,vahadane_Errors
+7180,2758,98,3.1667130919220057,3.0,0.43454038997214484,4060,0.9360724233983287,459,0.8888579387186629,798,0.9072423398328691,666
